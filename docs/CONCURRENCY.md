@@ -1,0 +1,2 @@
+# Concurrency
+[Worker](../examples/worker.ur) moves an integer list into a sorting worker and waits for completion before handing the result back. The source is empty. Thread creation can fall back to local sorting. Shared snapshots and graphs are single-threaded. Slots belong to invocations. By default the compiler uses one thread. Optional parallel loop scheduling requires a compatible OpenMP runtime. Use `Uran explain` to inspect the selected plan.

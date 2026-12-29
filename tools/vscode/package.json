@@ -1,0 +1,32 @@
+{
+  "name": "uran-language",
+  "publisher": "local",
+  "version": "1.0.0-rc.1",
+  "displayName": "Uranium language",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "uran",
+        "extensions": [
+          ".ur"
+        ],
+        "aliases": [
+          "Uranium"
+        ]
+      }
+    ],
+    "grammars": [
+      {
+        "language": "uran",
+        "scopeName": "source.uran",
+        "path": "./syntaxes/uran.tmLanguage.json"
+      }
+    ]
+  }
+}

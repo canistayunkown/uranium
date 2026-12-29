@@ -1,0 +1,36 @@
+{
+  "scopeName": "source.uran",
+  "patterns": [
+    {
+      "name": "comment.line.double-slash.uran",
+      "match": "//.*$"
+    },
+    {
+      "name": "string.quoted.double.uran",
+      "begin": "\"",
+      "end": "\"",
+      "patterns": [
+        {
+          "name": "constant.character.escape.uran",
+          "match": "\\\\."
+        }
+      ]
+    },
+    {
+      "name": "keyword.control.uran",
+      "match": "\\b(fn|struct|use|pub|return|if|else|match|enum|while|for|each|in|var|let|edit|and|or|not)\\b"
+    },
+    {
+      "name": "storage.type.uran",
+      "match": "\\b(array|batch|text|bool|int|float)\\b"
+    },
+    {
+      "name": "constant.numeric.uran",
+      "match": "\\b\\d+(\\.\\d+)?\\b"
+    },
+    {
+      "name": "entity.name.function.uran",
+      "match": "\\b[a-zA-Z_]\\w*(?=\\s*\\()"
+    }
+  ]
+}

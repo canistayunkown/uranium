@@ -1,0 +1,5 @@
+* text=auto eol=lf
+Uran text eol=lf
+*.cmd text eol=crlf
+*.ur text eol=lf
+*.jpg binary

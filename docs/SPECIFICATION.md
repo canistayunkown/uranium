@@ -1,0 +1,2 @@
+# Candidate specification
+The [grammar and type rules](LANGUAGE.md) and [lifetime rules](MEMORY_MODEL.md) together define this candidate. Resolve the updated owner-return rules first. Source is UTF-8. A program has one main entry. A directory project uses main.ur. Module imports use sibling files. Native ABI, object layout, allocation address, diagnostic wording, timing and optimizer choices are implementation details. Experimental graph and thread APIs may change. Report observable disagreements between baseline and optimized execution with the input and flags.

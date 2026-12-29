@@ -1,0 +1,5 @@
+INFO server started
+ERROR route not found
+WARN retrying
+ERROR upload failed
+INFO ready
